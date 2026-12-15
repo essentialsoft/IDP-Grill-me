@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESI IDP Career Coach"
+  short_description: "Define your ESI development goals through coaching"
+  default_prompt: "Use $esi-idp-career-coach to ask me one question at a time and help me define an IDP goal that supports a company priority and builds toward my next Career Guide level."
